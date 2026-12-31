@@ -1,0 +1,11 @@
+build/
+__pycache__/
+.venv/
+.DS_Store
+# files from the unit: never publish them
+*.exe
+*.dll
+*.bin
+*.nb0
+homeprova.cfg
+homeprova_*.txt
