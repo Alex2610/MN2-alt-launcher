@@ -98,6 +98,10 @@ How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md).
 
 Reports are welcome, especially with the unit's software version and the log. Please **do not upload** Renault programs, firmware or images. Buttons shown as "Altro" are ones it could not name; the log lists their image number.
 
+## ☕ Support the project
+
+If this project is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/alex2610).
+
 ## Credits and licence
 
 MIT, see [LICENSE](LICENSE). The build system, linker and Windows CE headers come from [cluth17/window-ce-mips-carplay-starter](https://github.com/cluth17/window-ce-mips-carplay-starter) (MIT). Icons and layout are original. No Renault code, images or firmware are included. Renault and MediaNav are trademarks of their owners.
