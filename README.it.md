@@ -102,6 +102,8 @@ Le segnalazioni sono benvenute, soprattutto con la versione software dell'unità
 
 Se questo progetto ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/alex2610).
 
+Questo progetto usa gli strumenti di [cluth17](https://github.com/cluth17), autore di [window-ce-mips-carplay-starter](https://github.com/cluth17/window-ce-mips-carplay-starter). Non abbiamo trovato un suo link pubblico per donazioni, ma puoi sostenere il suo lavoro con una stella o un contributo. Se conosci un link, apri una segnalazione e lo aggiungeremo qui.
+
 ## Crediti e licenza
 
 MIT, vedi [LICENSE](LICENSE). Sistema di compilazione, linker e intestazioni per Windows CE vengono da [cluth17/window-ce-mips-carplay-starter](https://github.com/cluth17/window-ce-mips-carplay-starter) (MIT). Icone e disposizione sono originali. Non sono inclusi codice, immagini o firmware Renault. Renault e MediaNav sono marchi dei rispettivi proprietari.
